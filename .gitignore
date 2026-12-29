@@ -3,3 +3,4 @@ __pycache__/
 logs/
 wandb/
 .ipynb_checkpoints/
+.DS_Store
